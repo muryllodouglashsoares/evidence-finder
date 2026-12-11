@@ -11,7 +11,7 @@ Aplicação desktop para **pesquisar em evidências digitais** (capturas de tela
 
 ![Tela inicial do Evidence Finder](docs/screenshots/Dashboard.png)
 
-> **Estado do projeto:** versão `0.1.0`, em desenvolvimento. O núcleo foi compilado e testado em **Linux**; a validação em **Windows real**, o **instalador** e os testes de qualidade com o **modelo semântico real** ainda estão **pendentes** (veja [Estado atual e limitações](#estado-atual-e-limitações)). Ainda não há instalador publicado para download.
+> **Estado do projeto:** versão `0.1.0`. O núcleo foi compilado e testado em **Linux**; a validação em **Windows real**, o **instalador** e os testes de qualidade com o **modelo semântico real** ainda estão **pendentes** (veja [Estado atual e limitações](#estado-atual-e-limitações)). Ainda não há instalador publicado para download.
 
 ## O problema
 
